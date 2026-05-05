@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+
+build/
+*.exe
+
+results/audio/*
+results/plots/*
+results/reports/*
+
+*.wav
+*.csv
